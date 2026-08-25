@@ -1,6 +1,6 @@
 cask "rabbitmqadmin-ng" do
-  version "2.32.0"
-  sha256 "89abf689658b3993fca6b169aeda3a72a66203acfb8524e6f9afd06e5475546916a7476933f272cd04eb5c4692e1aa006089188809f19496996cf344690fa044"
+  version "2.34.0"
+  sha256 "8613e20e0d6a84c8e0b0704b30f23cc55204c4883dac8455fccd54dda5e79e1f"
 
   url "https://github.com/rabbitmq/rabbitmqadmin-ng/releases/download/v#{version}/rabbitmqadmin-#{version}-aarch64-apple-darwin.tar.gz"
   name "rabbitmqadmin-ng"
